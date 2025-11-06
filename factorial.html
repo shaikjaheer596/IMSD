@@ -1,0 +1,33 @@
+Here's a corrected and improved version of your HTML and JavaScript code. It includes input validation, better formatting, and avoids using document.write() which can overwrite the entire page if used after the DOM is loaded.
+
+✅ Corrected Code
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Factorial using Function</title>
+</head>
+<body>
+  <h2>Find Factorial of a Number</h2>
+  <p id="output"></p>
+
+  <script>
+    function factorial(num) {
+      let fact = 1;
+      for (let i = 1; i <= num; i++) {
+        fact *= i;
+      }
+      return fact;
+    }
+
+    let number = parseInt(prompt("Enter a non-negative integer:"));
+
+    let output = document.getElementById("output");
+    if (isNaN(number) || number < 0) {
+      output.textContent = "Please enter a valid non-negative integer.";
+    } else {
+      let result = factorial(number);
+      output.textContent = "Factorial of " + number + " is " + result;
+    }
+  </script>
+</body>
+</html>

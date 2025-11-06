@@ -1,0 +1,30 @@
+<html>
+    </head>
+    <body>
+        <h2>JavaScript String Object Example</h2>
+        <p id="output"></p>
+        <script>
+            let text = "Hello JavaScript World!";
+            let length = text.length;
+            let upper = text.toUpperCase();
+            let lower = text.toLowerCase();
+            let trimmed = text.trim();
+            let sliced = text.slice(6, 16);
+            let replaced = text.replace("World","Programmers");
+            let charAtPos = text.charAt(7);
+            let index = text.indexOf("JavaScript");
+            let splitted = text.trim().split(" ");    
+            document.getElementById("output").innerHTML = 
+            "<b>Original String:</b> " + text + "<br>" + 
+            "<b>Length:</b> " + length + "<br>" + 
+            "<b>UpperCase:</b> " + upper + "<br>" + 
+            "<b>LowerCase:</b> " + lower + "<br>" + 
+            "<b>Trimmed:</b> " + trimmed + "<br>" + 
+            "<b>Sliced(6, 16):</b> " + sliced + "<br>" + 
+            "<b>Replaced:</b> " + replaced + "<br>" + 
+            "<b>Character at 7:</b> " + charAtPos + "<br>" + 
+            "<b>Index of 'JavaScript':</b> " + index + "<br>" + 
+            "<b>Splitted:</b> " + splitted.join(", "); 
+        </script>
+    </body>
+</html>

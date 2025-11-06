@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <title>Math <Object> Properties and Methods</Object></title>
+    </head>
+    <body>
+        <h2>Math Object Example</h2>
+        <p id="output"></p>
+        <script>
+            let piValue = Math.PI;
+            let eValue = Math.E;
+            let sqrt2Value = Math.SQRT2;
+            let sqrtResult = Math.sqrt(64);
+            let powertResult = Math.pow(2, 5);
+            let absResult = Math.abs(-64);
+            let roundtResult = Math.round(4.7);
+            let ceilResult = Math.ceil(4.2);
+            let floorResult = Math.floor(4.8);
+            let randomResult = Math.random();
+            let maxResult = Math.max(3,5,7,8,10);
+            let minResult = Math.min(1,7,3,90,5);
+            document.getElementById("output").innerHTML = 
+            "<b>Properties:</b><br>" +
+            "PI: "+ piValue + "<br>" +
+            "<SQRT2: " + sqrt2Value + "</br><br>" +
+            "<b>Methods:</b><br>" +
+            "Squre Root of 64: " + sqrtResult + "<br>" +
+            "2^5 (Power): " + powertResult + "<br>" +
+            "Absolute of -64: " + absResult + "<br>" +
+            "Round(4.7): " + roundtResult + "<br>" +
+            "Ceil(4.2): " + ceilResult + "<br>" +
+            "Floor(4.8): " + floorResult + "<br>" +
+            "Random Number (0-1): " + randomResult + "<br>" +
+            "Max(3,5,7,8,10): " + maxResult + "<br>" + 
+            "Min(1,7,3,90,5): " + minResult;
+        </script>
+    </body>
+</html>

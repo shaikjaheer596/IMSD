@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Window object example</title>
+    </head>
+    <body>
+        <h1>Window Object DEmo</h1>
+        <button onclick="showwindowInfo()">Show Window Info</button>
+        <button onclick="openNweWindow()">Open New Window</button>
+        <button onclick="clodeNewWindow()">Close New Window</button>
+
+        <div id="output"></div>
+        <script>
+            let newWin;
+
+            function showwindowInfo(){
+                let width = window.innerWidth;
+                let height = window.innerHeight;
+                let locationHerf = window.location.herf;
+
+                document.getElementById("Output").innerHTML =
+                 "Window width: " + width + "px<br>" +
+                 "Window Height: " + height + "Px<br>" +
+                 "Current URL: " + locationHerf;
+            }
+
+            function openNweWindow(){
+                newWin= window.open()("https://www.google.com","Example",
+                "width=400,height=300")
+            }
+
+            function clodeNewWindow(){
+                if (newWin){
+                    newWin.close();
+                }
+            }
+        </script>
+    </body>
+</html>
